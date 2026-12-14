@@ -4,6 +4,8 @@ Curated, token-lean **`SKILL.md`** playbooks compatible with **Claude Code** (`.
 
 ## Free AI Agent & AEO Developer Tools
 
+- **[25 One-Click MCP Server Config Generators (GitHub, Supabase, Postgres, Playwright, Blender, Figma, ElevenLabs)](https://skillmdgenerator.com/mcp-servers-config-directory.html)** — Instant `mcp.json` presets for Claude Desktop, Cursor, VS Code, and Claude Code.
+- **[ElevenLabs Voice AI MCP Configurator (Windows + macOS)](https://skillmdgenerator.com/mcp-config-elevenlabs.html)** — One-click `elevenlabs-mcp` config generator with `uvx` PATH troubleshooting.
 - **[Interactive SKILL.md Studio & ZIP Packager](https://skillmdgenerator.com/)** — Create, lint YAML frontmatter, measure token budget, and export pure-JS `.zip` packages client-side.
 - **[Free Online `llms.txt` Generator (AEO Ready)](https://skillmdgenerator.com/llms-txt-generator.html)** — Generate clean, AI-crawler-ready `llms.txt` files for Answer Engine Optimization.
 - **[Online `mcp.json` Config Validator & Windows `npx` Fixer](https://skillmdgenerator.com/mcp-json-config-validator.html)** — Validate MCP client configurations and automatically fix Windows `cmd /c npx` paths.
